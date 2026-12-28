@@ -13,7 +13,7 @@ st.set_page_config(
 
 # Load dataset
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = PROJECT_ROOT / "data" / "superstore_sales.csv"
+DATA_PATH = PROJECT_ROOT / "Data" / "superstore_sales.csv"
 
 df = pd.read_csv(DATA_PATH)
 print("Dataset shape:", df.shape)
